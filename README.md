@@ -13,5 +13,6 @@ I really enjoy playing online games and some of the other sports such as snooker
 - Chatgpt: ask about the general stuff
 - Perplexity: to cite and find the source
 - NotebookLM: summarize the previous lessons
+- Claude: used for Algorithm explantion
 ## Contact
 https://t.me/leanghour1122
